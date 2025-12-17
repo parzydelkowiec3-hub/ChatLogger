@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: ChatLogger
+## Notes: Logs chat messages to SavedVariables. (Turtle WoW edition)
+## Author: Tuziak
+## SavedVariables: ChatLogger_DB, ChatLogger_Config
+
+ChatLogger.lua
